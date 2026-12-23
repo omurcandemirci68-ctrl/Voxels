@@ -1,0 +1,8 @@
+{
+  "appId": "com.voxelyikim.online",
+  "appName": "Voxel Yıkım",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
